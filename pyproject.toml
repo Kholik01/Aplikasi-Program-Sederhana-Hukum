@@ -1,0 +1,5 @@
+[project]
+name = "PySide Widgets Project"
+
+[tool.pyside6-project]
+files = ["DataBase.py", "Data_Pemilik.ui", "form.ui", "logika_Data_Pemilik.py", "main.py"]
